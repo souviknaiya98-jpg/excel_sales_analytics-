@@ -3,9 +3,9 @@
 
 - **Project objective:** 
 
-    **1.** Create a _[customer performance report]()_ 
+    **1.** Create a _[customer performance report](https://github.com/souviknaiya98-jpg/excel_sales_analytics-/blob/main/Customer%20sales%20report.pdf)_ 
 
-    **2.** Conduct a comprehensive comparison between _[market performance and sales targets]()_
+    **2.** Conduct a comprehensive comparison between _[market performance and sales targets](https://github.com/souviknaiya98-jpg/excel_sales_analytics-/blob/main/Market%20vs%20Target%20report.pdf)_
 
 - **Purpose of sales analytics:** Empower businesses to monitor and evaluate their sales activities and performance.
 
@@ -18,9 +18,10 @@
 
 - **Project objective:** 
 
-    **1.** Create Profit and Loss (P&L) reports by _[Fiscal Year]()_ & _[Months]()_ 
+    **1.** Create Profit and Loss (P&L) reports by _[Fiscal Year](https://github.com/souviknaiya98-jpg/excel_sales_analytics-/blob/main/P%26L%20by%20year.pdf)_ & _[Months](https://github.com/souviknaiya98-jpg/excel_sales_analytics-/blob/main/P%26L%20by%20Month.pdf)_
 
-   **2.** Create Profit and Loss (P&L) reports by _[Markets]()_
+   **2.** Create Profit and Loss (P&L) reports by _[Markets](https://github.com/souviknaiya98-jpg/excel_sales_analytics-/blob/main/P%20%26%20L%20by%20Market.pdf)_
+   **3.** Create Gross Margin % (GM%) reports by _[Subzone](https://github.com/souviknaiya98-jpg/excel_sales_analytics-/blob/main/quater%20wise%20gm%25%20in%20subzone.pdf)_
 
 - **Purpose of sales analytics:** Evaluation of financial performance, support decision-making, and facilitate communication with stakeholders.
 
